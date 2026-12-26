@@ -1,9 +1,9 @@
 export const SITE = {
   brand: 'Ankur Singh',
   copyright: '© 2026 Ankur Singh. All rights reserved.',
-  resumeUrl: '/Ankur_Singh_Resume.pdf',
+  resumeUrl: `${import.meta.env.BASE_URL}Ankur_Singh_Resume.pdf`,
   resumeFilename: 'Ankur_Singh_Resume.pdf',
-  photoUrl: '/ankur-photo.jpg',
+  photoUrl: `${import.meta.env.BASE_URL}ankur-photo.jpg`,
   githubUrl: 'https://github.com/redeagle17',
   email: 'singh.ankur.works@gmail.com',
   phone: '+91 9618930470',
